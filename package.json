@@ -1,0 +1,21 @@
+{
+  "name": "tinify-image-optimizer",
+  "version": "1.0.0",
+  "description": "Node.js application for optimizing images using Tinify API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "tinify",
+    "image",
+    "optimization",
+    "compression"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "tinify": "^1.7.1",
+    "dotenv": "^16.4.5"
+  }
+}

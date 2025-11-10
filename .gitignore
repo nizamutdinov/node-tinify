@@ -1,0 +1,7 @@
+node_modules/
+.env
+images/
+optimizedImages/
+.DS_Store
+.idea/
+npm-debug.log
